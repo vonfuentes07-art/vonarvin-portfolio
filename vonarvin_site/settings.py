@@ -22,12 +22,12 @@ SECRET_KEY = os.environ.get(
 DEBUG = os.environ.get("DEBUG", "True").strip().lower() in ("true", "1", "yes", "on")
 
 raw_allowed_hosts = os.environ.get(
-    "ALLOWED_HOSTS", "127.0.0.1,localhost,.vercel.app"
+    "ALLOWED_HOSTS", "127.0.0.1,localhost,.vercel.app,.pythonanywhere.com"
 )
 ALLOWED_HOSTS = [host.strip() for host in raw_allowed_hosts.split(",") if host.strip()]
 
 raw_csrf_origins = os.environ.get(
-    "CSRF_TRUSTED_ORIGINS", "https://*.vercel.app"
+    "CSRF_TRUSTED_ORIGINS", "https://*.vercel.app,https://*.pythonanywhere.com"
 )
 CSRF_TRUSTED_ORIGINS = [
     origin.strip() for origin in raw_csrf_origins.split(",") if origin.strip()
