@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+db.sqlite3
+staticfiles
+.env
+.env.local
+.vercel
+.DS_Store
+.git
+README.md
